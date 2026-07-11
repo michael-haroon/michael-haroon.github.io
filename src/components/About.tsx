@@ -40,13 +40,16 @@ const About = () => {
                 <div className="flex justify-between items-start">
                   <div>
                     <h3 className="font-semibold text-lg">UC Berkeley</h3>
-                    <p className="text-muted-foreground">Bachelor of Arts, Applied Mathematics</p>
+                    <p className="text-muted-foreground">BA, Applied Mathematics</p>
                   </div>
                   <Badge variant="secondary">2024</Badge>
                 </div>
-                <p className="text-sm text-muted-foreground">My background focused on the core of algebra, analysis,
-                  statistics, probability, and nonlinear optimization, and discrete optimization.
-                  I was a also a research assistant, lab mentor, and IT technician.</p>
+                <p className="text-sm text-muted-foreground">- Algebra, analysis,
+                  statistics, probability, nonlinear optimization, and discrete optimization.
+                  </p>
+                  <p className="text-sm text-muted-foreground">
+                    - Research assistant, lab mentor, and IT technician.
+                  </p>
 
               </div>
               
@@ -54,14 +57,19 @@ const About = () => {
                 <div className="flex justify-between items-start">
                   <div>
                     <h3 className="font-semibold text-lg">Long Beach City College</h3>
-                    <p className="text-muted-foreground">Associate's Degree, Mathematics</p>
+                    <p className="text-muted-foreground">AA, Mathematics</p>
                   </div>
                   <Badge variant="outline">2022</Badge>
                 </div>
                 <p className="text-sm text-muted-foreground">
-                  I was a declared physics major despite never having taken a physics course. Most of my courses were humanities.
-                  I was a tutor and student rep on a hiring committee. I was recognized as one of the best math students for the year 2020-2021, 
-                  and I was commended for my skills, contributions, and performance on the hiring committee.
+                  - Tutor and student representative on a hiring committee. I was commended for my skills, contributions, and performance on the hiring committee
+                </p>
+                <p className="text-sm text-muted-foreground">
+                  - I was a declared physics major despite never having taken a physics course. 
+                  Most of my courses were humanities.
+                </p>
+                <p className="text-sm text-muted-foreground">
+                  - I was recognized as one of the best math students for the year 2020-2021. 
                 </p>
               </div>
             </CardContent>
@@ -85,15 +93,14 @@ const About = () => {
               <div>
                 <div className="flex flex-wrap gap-2">
                   <p>
-                    My interests tend to change but mostly cover entrepernurship, AI/ML, trading, engineering, and poker.
+                    - Gaming, entrepernurship, AI/ML, sports trading, engineering, poker, and people-watching.
                   </p>
                   <p>
-                    Poker taught me how to count,
-                    understand player behavior, model risk, and accept losses/sunken costs.
+                    - Poker taught me how to count, model risk, and accept losses/sunken costs.
                   </p>
-                  <p>I was at Y Combinator's AI Start School in Summer 2025. I have $25,000 of AWS credit, so if you have an idea, let me know.</p>
-                  <p>I have a dog that I dearly love. I am an avid gym goer and Olympic lifting hobbyist.</p>
-                  <p>I also follow news on wealth inequality and economics.</p>
+                  <p>- I was at Y Combinator's AI Start School in Summer 2025. I have $25,000 of AWS credit, so if you have an idea, let me know.</p>
+                  <p>- I have a dog that I dearly love. I am an avid gym goer and Olympic lifting hobbyist.</p>
+                  <p>- I also follow news on wealth inequality and economics.</p>
 
 
                 </div>
