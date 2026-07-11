@@ -25,12 +25,19 @@ const Header = () => {
             >
               <Link to="/">Home</Link>
             </Button>
-            <Button 
-              variant={isActive('/blog') ? "default" : "ghost"} 
-              size="sm" 
+            <Button
+              variant={isActive('/blog') ? "default" : "ghost"}
+              size="sm"
               asChild
             >
               <Link to="/blog">Blog</Link>
+            </Button>
+            <Button
+              variant={isActive('/projects') ? "default" : "ghost"}
+              size="sm"
+              asChild
+            >
+              <Link to="/projects">Projects</Link>
             </Button>
           </div>
           <div className="flex gap-2">
