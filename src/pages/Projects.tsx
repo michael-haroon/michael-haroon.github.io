@@ -15,6 +15,7 @@ type Project = {
   githubUrl?: string;
   liveUrl?: string;
   featured?: boolean;
+  order?: number;
   image?: string;
   blogSlug?: string;
   slug: string;
@@ -38,6 +39,9 @@ const Projects = () => {
       })
     ).then((loaded) => {
       loaded.sort((a, b) => {
+        const ao = a.order ?? Infinity;
+        const bo = b.order ?? Infinity;
+        if (ao !== bo) return ao < bo ? -1 : 1;
         if (a.featured && !b.featured) return -1;
         if (!a.featured && b.featured) return 1;
         return (a.title ?? '').localeCompare(b.title ?? '');
@@ -55,7 +59,7 @@ const Projects = () => {
           <div className="text-center mb-12">
             <h1 className="text-4xl font-bold tracking-tight mb-4">Projects</h1>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              Things I've built — analysis tools, calculators, and software.
+              Things I've built.
             </p>
           </div>
 
