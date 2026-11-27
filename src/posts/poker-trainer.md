@@ -7,7 +7,7 @@ category: "swe"
 tags: ""
 pinned: true
 ---
-I built a new app for myself and for anyone interested in learning poker, especially in-person poker. Online tools are hard to use and not catered to my needs so I made this application for those who need to learn pot odds and how to read people.
+I built a new app for myself and for anyone interested in learning poker, especially in-person poker. Online tools are hard to use and not catered to my needs so I made this application. It's for those who want drills to learn pot odds and how to read people.
 
 &nbsp;
 
