@@ -4,8 +4,9 @@ excerpt: "A draft of my research paper testing whether Kalshi's MLB markets are 
 author: "Michael Haroon"
 date: "2026-11-27"
 category: "trading"
-image: "/futures.png"
+image: "/mlb-paper.png"
 tags: ""
+pinned: true
 ---
 This is a draft of my research paper testing whether Kalshi's MLB markets are efficient against models trained on public game, weather, and engineered data. It's still being proofread and is not a final draft, so expect rough edges and changes.
 

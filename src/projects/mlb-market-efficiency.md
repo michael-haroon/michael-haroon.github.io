@@ -9,7 +9,7 @@ technologies:
 githubUrl: ""
 liveUrl: "/mlb-market-efficiency-draft.pdf"
 featured: true
-image: "/futures.png"
+image: "/mlb-paper.png"
 blogSlug: "mlb-market-efficiency-draft"
 ---
 
