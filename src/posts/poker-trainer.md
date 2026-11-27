@@ -4,6 +4,7 @@ excerpt: "I built a poker app for myself and anyone who wants to learn poker, wi
 author: "Michael Haroon"
 date: "2026-11-27"
 category: "swe"
+image: "/poker.png"
 tags: ""
 pinned: true
 ---

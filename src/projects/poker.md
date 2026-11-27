@@ -7,6 +7,7 @@ technologies:
   - TypeScript
 githubUrl: ""
 liveUrl: "https://poker-ashen-eight.vercel.app"
+image: "/poker.png"
 featured: true
 blogSlug: "poker-trainer"
 ---
