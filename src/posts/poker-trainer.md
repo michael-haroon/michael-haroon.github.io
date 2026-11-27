@@ -1,5 +1,5 @@
 ---
-title: "A poker app for learning the game, especially in person"
+title: "A poker app for learning the in-person game"
 excerpt: "I built a poker app for myself and anyone who wants to learn poker, with a focus on playing live at a table."
 author: "Michael Haroon"
 date: "2026-11-27"
