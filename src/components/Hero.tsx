@@ -16,9 +16,6 @@ const Hero = () => {
           <Button asChild>
             <a href="#about">About Me</a>
           </Button>
-          <Button variant="outline" asChild>
-            <a href="mailto:michaelharoon@messymachine.edu">Contact Me</a>
-          </Button>
         </div>
         <div className="flex justify-center gap-4 mt-6 animate-fade-in">
           <Button variant="ghost" size="icon" asChild>

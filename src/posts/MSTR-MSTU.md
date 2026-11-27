@@ -5,7 +5,6 @@ author: "Michael Haroon"
 date: "2026-03-07"
 category: "trading"
 tags: ""
-pinned: true
 image: "https://static.stocktitan.net/company-logo/mstr-lg.webp"
 ---
 Key finding is that YFinance data made it look EXTREMELY profitble, but with real quotes, borrowing cost, and the wide bid-ask spread of MSTU, it was barely making returns on $1000 capital. Here is my analysis:
