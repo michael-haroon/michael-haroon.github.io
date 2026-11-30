@@ -1,0 +1,3 @@
+i remember when i was in elementary and minecraft was the rage, i downloaded it and killed a sheep for nothing to come out and i thought it was aprt of the game. i asked my friend how do i get wool and he said kill the sheep and i did and i never got the whool
+
+it took me years after, once in high school, when i got minecraft for my xbox, and got the wool i realized that i just had to pay for the game. but i never thought of that as a solujton. i was playing the demo

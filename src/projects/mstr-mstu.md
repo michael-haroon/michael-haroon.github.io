@@ -9,6 +9,7 @@ technologies:
 githubUrl: "https://github.com/michael-haroon/MSTR-MSTU-tracking-error-analysis"
 liveUrl: ""
 featured: true
+order: 5
 image: "https://static.stocktitan.net/company-logo/mstr-lg.webp"
 blogSlug: "MSTR-MSTU"
 ---

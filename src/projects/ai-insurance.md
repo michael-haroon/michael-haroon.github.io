@@ -1,7 +1,7 @@
 ---
 title: "AI Insurance"
 description: "File parser for insurance claims."
-category: "Full-Stack"
+category: "SWE"
 technologies:
   - Next.js
   - LLM
@@ -9,6 +9,7 @@ technologies:
 githubUrl: "https://github.com/michael-haroon/ai-insurance"
 liveUrl: ""
 featured: true
+order: 4
 image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWVmYIHSaEkocgQrCr025WlLp1ecIm0WMt2Q&s"
 ---
 

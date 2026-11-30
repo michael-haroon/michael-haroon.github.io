@@ -9,6 +9,7 @@ githubUrl: ""
 liveUrl: "https://poker-ashen-eight.vercel.app"
 image: "/poker.png"
 featured: true
+order: 1
 blogSlug: "poker-trainer"
 ---
 
