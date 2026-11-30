@@ -11,7 +11,6 @@ liveUrl: ""
 featured: true
 order: 5
 image: "https://static.stocktitan.net/company-logo/mstr-lg.webp"
-blogSlug: "MSTR-MSTU"
 ---
 
 Pairs trading analysis on MSTR and its 2x leveraged ETF MSTU. The key finding was that free data sources made the strategy look extremely profitable, but real-world frictions (borrowing costs, bid-ask spread on MSTU) reduced returns to nearly nothing on $1000 capital.
