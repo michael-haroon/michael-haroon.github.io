@@ -1,5 +1,5 @@
 ---
-title: "Draft: A Systematic Audit of Market Efficiency in MLB Prediction Markets"
+title: "A Systematic Audit of Market Efficiency in MLB Prediction Markets"
 excerpt: "A draft of my research paper testing whether Kalshi's MLB markets are efficient against models trained on public data."
 author: "Michael Haroon"
 date: "2026-11-27"
