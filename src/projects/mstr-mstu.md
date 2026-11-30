@@ -7,6 +7,7 @@ technologies:
   - Pandas
   - YFinance
 githubUrl: "https://github.com/michael-haroon/MSTR-MSTU-tracking-error-analysis"
+blogSlug: "MSTR-MSTU"
 liveUrl: ""
 featured: true
 order: 5
