@@ -4,6 +4,7 @@ excerpt: "Pairs trading is famous but crowded. It's not as profitble as a saving
 author: "Michael Haroon"
 date: "2026-03-07"
 category: "trading"
+featured: false
 tags: ""
 image: "https://static.stocktitan.net/company-logo/mstr-lg.webp"
 ---
