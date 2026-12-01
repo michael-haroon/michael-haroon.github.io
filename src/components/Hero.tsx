@@ -26,7 +26,7 @@ const Hero = () => {
             </a>
           </Button>
           <Button variant="ghost" size="icon" asChild>
-            <a href="mailto:mrharoon@berkeley.edu" aria-label="Email">
+            <a href="mailto:michael.r.haroon@gmail.com" aria-label="Email">
               <Mail className="h-5 w-5" />
             </a>
           </Button>
