@@ -30,11 +30,11 @@ const Hero = () => {
               <Mail className="h-5 w-5" />
             </a>
           </Button>
-          <Button variant="ghost" size="icon" asChild>
+          {/* <Button variant="ghost" size="icon" asChild>
             <a href="https://kaggle.com/michaelharoon" target="_blank" rel="noopener noreferrer" aria-label="Kaggle">
               <span className="font-bold text-sm">Kaggle</span>
             </a>
-          </Button>
+          </Button> */}
         </div>
       </div>
     </section>
