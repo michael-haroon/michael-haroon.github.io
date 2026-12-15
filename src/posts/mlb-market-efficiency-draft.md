@@ -12,4 +12,8 @@ This is a draft of my research paper testing whether Kalshi's MLB markets are ef
 
 &nbsp;
 
-Read it here: <a href="/mlb-market-efficiency-draft.pdf" style="color:blue">MLB_REPORT_concise.pdf</a>
+Read the first page here: <a href="/mlb-market-efficiency-draft.pdf" style="color:blue">MLB_REPORT_concise.pdf</a>
+
+&nbsp;
+
+If you are interested in the full paper, please email me: michael.r.haroon@gmail.com.
