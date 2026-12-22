@@ -92,6 +92,7 @@ const About = () => {
               
               <div>
                 <div className="flex flex-wrap gap-2">
+                  <p>- I actually wanted to study CS, but during my first year at Berkeley I could not sleep because I shared a room with a gamer who dropped out. So I took the easy way out and studied math. This was also the time of the UC strike, where discussions, labs, and grading were halted.</p>
                   <p>
                     - Gaming, entrepernurship, AI/ML, sports trading, engineering, poker, and people-watching.
                   </p>
